@@ -13,3 +13,5 @@ Move the binary into `/usr/local/bin`, then run it from any terminal with a city
    `suncheck London`
 
 4. The app displays the current weather details for that location.
+
+# Link to the API doc https://www.weatherapi.com/docs/
